@@ -1,0 +1,403 @@
+{
+  "date": "2026-12-02",
+  "reviewer": "Codex Agent",
+  "method": "目的抽样；逐陈述语义对读、在线文本复查、缓存选段映射和指纹核对；不是随机抽样或学生本人签核",
+  "reviewed_cards": 9,
+  "statement_checks": 20,
+  "authorship_relation_checks": 5,
+  "locator_supplements": 1,
+  "new_substantive_errors_found_in_sample": 0,
+  "human_signed_review_count": 0,
+  "full_library_accuracy_not_inferred": true,
+  "rows": [
+    {
+      "check_id": "C01",
+      "ku_id": "ku-william-morris",
+      "claim_id": "morris-machine-conditions",
+      "source_id": "morris-topic-final-20261202-useful",
+      "selected_lines": [
+        4
+      ],
+      "judgment": "supported",
+      "basis": "原文把减轻不愿从事劳动与共同利益相连，卡片保留社会条件。",
+      "note": ""
+    },
+    {
+      "check_id": "C02",
+      "ku_id": "ku-william-morris",
+      "claim_id": "morris-machine-restriction",
+      "source_id": "morris-topic-final-20261202-useful",
+      "selected_lines": [
+        5
+      ],
+      "judgment": "supported",
+      "basis": "原文同时设想日常机器使用可能受限，卡片没有推为无限机械化。",
+      "note": ""
+    },
+    {
+      "check_id": "C03",
+      "ku_id": "ku-william-morris",
+      "claim_id": "morris-machine-aesthetic-critique",
+      "source_id": "morris-topic-final-20261202-revival",
+      "selected_lines": [
+        4
+      ],
+      "judgment": "supported",
+      "basis": "原文区分静态评价与历史作用，同时强烈批评机器生产的审美后果。",
+      "note": ""
+    },
+    {
+      "check_id": "C04",
+      "ku_id": "ku-william-morris",
+      "claim_id": "morris-labour-machinery",
+      "source_id": "morris-topic-final-20261202-relations",
+      "selected_lines": [
+        4
+      ],
+      "judgment": "supported",
+      "basis": "原文要求机器服务于节省必要劳苦而非利润；卡片按规范性主张著录。",
+      "note": ""
+    },
+    {
+      "check_id": "C05",
+      "ku_id": "ku-william-morris",
+      "claim_id": "ch10-body-1",
+      "source_id": "wdh-crossbook52-original-proof-20261201-src-11",
+      "selected_lines": [
+        14
+      ],
+      "judgment": "supported",
+      "basis": "书中明确区分工匠理想、合作实践与适合工序中的机器使用。",
+      "note": "本次对照已存校勘文本，未重新逐页检查原PDF；书的解释不直接等于莫里斯原话。"
+    },
+    {
+      "check_id": "C06",
+      "ku_id": "ku-william-morris",
+      "claim_id": "wang-ch03-body-3",
+      "source_id": "wdh-crossbook52-original-proof-20261201-src-10",
+      "selected_lines": [
+        17
+      ],
+      "judgment": "supported",
+      "basis": "王受之选段确有反批量生产及高价矛盾的概括，卡片以本书解释归属保留。",
+      "note": "只能核实该书如此概括；不能据此宣布两书无矛盾或判定莫里斯唯一立场。"
+    },
+    {
+      "check_id": "C07",
+      "ku_id": "ku-morris-firm",
+      "claim_id": "morris-firm-machine-carpet",
+      "source_id": "morris-topic-final-20261202-vam",
+      "selected_lines": [
+        3
+      ],
+      "judgment": "supported",
+      "basis": "V&A明确记述设计并外包机织地毯，卡片没有写成莫里斯亲自制造。",
+      "note": ""
+    },
+    {
+      "check_id": "C08",
+      "ku_id": "ku-morris-firm",
+      "claim_id": "morris-firm-wilton",
+      "source_id": "morris-topic-final-20261202-vam",
+      "selected_lines": [
+        4
+      ],
+      "judgment": "supported",
+      "basis": "馆方另述Wilton式机织地毯，足以排除全部地毯均手工的笼统说法。",
+      "note": ""
+    },
+    {
+      "check_id": "C09",
+      "ku_id": "ku-kelmscott-press",
+      "claim_id": "morris-press-readable-books",
+      "source_id": "morris-topic-final-20261202-sparling",
+      "selected_lines": [
+        3,
+        4
+      ],
+      "judgment": "supported",
+      "basis": "转录分开莫里斯创办说明与Cockerell的描述、书目；本人说明明确谈美、易读及版面要素。",
+      "note": "采用Sparling所收转录及缓存，未声称本轮阅读1898年原版全部书页。"
+    },
+    {
+      "check_id": "C10",
+      "ku_id": "ku-kelmscott-press",
+      "claim_id": "morris-press-handmade-paper",
+      "source_id": "morris-topic-final-20261202-sparling",
+      "selected_lines": [
+        5
+      ],
+      "judgment": "supported",
+      "basis": "原文记手工亚麻纸、施胶、帘纹及约1473年的纸样参照；卡片未扩写墨水设备。",
+      "note": ""
+    },
+    {
+      "check_id": "C11",
+      "ku_id": "ku-kelmscott-chaucer-1896",
+      "claim_id": "morris-chaucer-issue-price",
+      "source_id": "morris-topic-final-20261202-sparling",
+      "selected_lines": [
+        7
+      ],
+      "judgment": "supported",
+      "basis": "书目分别列纸本425册、20英镑与皮纸本13册、120基尼；不混淆材料与币种。",
+      "note": ""
+    },
+    {
+      "check_id": "C12",
+      "ku_id": "ku-kelmscott-chaucer-1896",
+      "claim_id": "morris-chaucer-issue-date",
+      "source_id": "morris-topic-final-20261202-sparling",
+      "selected_lines": [
+        7
+      ],
+      "judgment": "supported",
+      "basis": "书目明确分列1896年5月8日题署与6月26日发行。",
+      "note": ""
+    },
+    {
+      "check_id": "C13",
+      "ku_id": "ku-morris-useful-work-text",
+      "claim_id": "topic-content",
+      "source_id": "morris-topic-final-20261202-useful",
+      "selected_lines": [
+        4,
+        5
+      ],
+      "judgment": "supported",
+      "basis": "文章实谈机器、劳动负担及使用条件；卡片概述未伪装直接引语。",
+      "note": ""
+    },
+    {
+      "check_id": "C14",
+      "ku_id": "ku-morris-revival-handicraft-text",
+      "claim_id": "topic-content",
+      "source_id": "morris-topic-final-20261202-revival",
+      "selected_lines": [
+        4,
+        5
+      ],
+      "judgment": "supported",
+      "basis": "批评机器审美后果与讨论历史作用均可在原文找到。",
+      "note": ""
+    },
+    {
+      "check_id": "C15",
+      "ku_id": "ku-morris-relations-art-labour-1890",
+      "claim_id": "topic-content",
+      "source_id": "morris-topic-final-20261202-relations",
+      "selected_lines": [
+        4,
+        5,
+        6
+      ],
+      "judgment": "supported",
+      "basis": "正文谈机器与劳动控制；书目说明1890版本及网页后附手稿结尾，卡片已作版本限定。",
+      "note": "网页末尾编辑说明不是莫里斯1890年正文。"
+    },
+    {
+      "check_id": "C16",
+      "ku_id": "ku-morris-walker-printing-1893",
+      "claim_id": "desc-zh",
+      "source_id": "morris-topic-final-20261202-printing",
+      "selected_lines": [
+        3
+      ],
+      "judgment": "supported",
+      "basis": "网页标题明确列莫里斯和沃克共同署名，没有把文章计为两篇。",
+      "note": ""
+    },
+    {
+      "check_id": "C17",
+      "ku_id": "ku-morris-walker-printing-1893",
+      "claim_id": "topic-content",
+      "source_id": "morris-topic-final-20261202-printing",
+      "selected_lines": [
+        4,
+        5
+      ],
+      "judgment": "supported_locator_corrected_in_topic_view",
+      "basis": "跨页组织在选段L4，纸张在L5；现卡仅引L5，内容可支持但定位不完整。",
+      "note": "本人复核后的专题浏览卡、输入及准备证据包均为L4-5；规范发布快照仍保留旧定位，当前补正随交付材料附送。"
+    },
+    {
+      "check_id": "C18",
+      "ku_id": "ku-artichoke-carpet-wmg-n14",
+      "claim_id": "desc-zh",
+      "source_id": "morris-topic-final-20261202-carpet",
+      "selected_lines": [
+        3
+      ],
+      "judgment": "supported",
+      "basis": "馆藏编号N14、机织技法、设计者和制造者在馆方条目分列。",
+      "note": ""
+    },
+    {
+      "check_id": "C19",
+      "ku_id": "ku-artichoke-carpet-wmg-n14",
+      "claim_id": "topic-content",
+      "source_id": "morris-topic-final-20261202-carpet",
+      "selected_lines": [
+        3
+      ],
+      "judgment": "supported",
+      "basis": "N14为较大地毯的一部分，原设计另指BLA449；两者未合并。",
+      "note": ""
+    },
+    {
+      "check_id": "C20",
+      "ku_id": "ku-artichoke-carpet-wmg-n14",
+      "claim_id": "identity-date",
+      "source_id": "morris-topic-final-20261202-carpet",
+      "selected_lines": [
+        3
+      ],
+      "judgment": "supported",
+      "basis": "条目日期明确标Designed 1875—1880；卡片未把设计年代当作样品制造年代。",
+      "note": ""
+    }
+  ],
+  "sources_integrity": [
+    {
+      "source_id": "morris-topic-final-20261202-carpet",
+      "sha256_matches": true,
+      "excerpt_mapping_checked": true
+    },
+    {
+      "source_id": "morris-topic-final-20261202-printing",
+      "sha256_matches": true,
+      "excerpt_mapping_checked": true
+    },
+    {
+      "source_id": "morris-topic-final-20261202-relations",
+      "sha256_matches": true,
+      "excerpt_mapping_checked": true
+    },
+    {
+      "source_id": "morris-topic-final-20261202-revival",
+      "sha256_matches": true,
+      "excerpt_mapping_checked": true
+    },
+    {
+      "source_id": "morris-topic-final-20261202-sparling",
+      "sha256_matches": true,
+      "excerpt_mapping_checked": true
+    },
+    {
+      "source_id": "morris-topic-final-20261202-useful",
+      "sha256_matches": true,
+      "excerpt_mapping_checked": true
+    },
+    {
+      "source_id": "morris-topic-final-20261202-vam",
+      "sha256_matches": true,
+      "excerpt_mapping_checked": true
+    },
+    {
+      "source_id": "wdh-ch10-with-ch08-ch09-page-checked-passages-20261130",
+      "sha256_matches": true,
+      "excerpt_mapping_checked": false
+    },
+    {
+      "source_id": "wdh-crossbook52-original-proof-20261201-src-10",
+      "sha256_matches": true,
+      "excerpt_mapping_checked": false
+    },
+    {
+      "source_id": "wdh-crossbook52-original-proof-20261201-src-11",
+      "sha256_matches": true,
+      "excerpt_mapping_checked": false
+    },
+    {
+      "source_id": "wdh-crossbook52-original-proof-20261201-src-12",
+      "sha256_matches": true,
+      "excerpt_mapping_checked": false
+    }
+  ],
+  "relations": [
+    {
+      "evidence_ids": [
+        "evd-morris-topic-final-20261202-ku-morris-useful-work-text-001"
+      ],
+      "object": "ku-morris-useful-work-text",
+      "predicate": "authored",
+      "relation_id": "rel-morris-topic-9608f8496524ce9",
+      "scope": "莫里斯撰写《Useful Work versus Useless Toil》；关系限本卡区分的文本或版本，不认证未核的首讲/首刊日期，也不将网页后附编辑文字全部归入原刊。",
+      "subject": "ku-william-morris",
+      "time": null
+    },
+    {
+      "evidence_ids": [
+        "evd-morris-topic-final-20261202-ku-morris-revival-handicraft-text-001"
+      ],
+      "object": "ku-morris-revival-handicraft-text",
+      "predicate": "authored",
+      "relation_id": "rel-morris-topic-089a184c67c9e02",
+      "scope": "莫里斯撰写《The Revival of Handicraft》；关系限本卡区分的文本或版本，不认证未核的首讲/首刊日期，也不将网页后附编辑文字全部归入原刊。",
+      "subject": "ku-william-morris",
+      "time": null
+    },
+    {
+      "evidence_ids": [
+        "evd-morris-topic-final-20261202-ku-morris-relations-art-labour-1890-001"
+      ],
+      "object": "ku-morris-relations-art-labour-1890",
+      "predicate": "authored",
+      "relation_id": "rel-morris-topic-83445aba8bb8245",
+      "scope": "莫里斯撰写《The Relations of Art to Labour (1890 version)》；关系限本卡区分的文本或版本，不认证未核的首讲/首刊日期，也不将网页后附编辑文字全部归入原刊。",
+      "subject": "ku-william-morris",
+      "time": null
+    },
+    {
+      "evidence_ids": [
+        "evd-morris-topic-final-20261202-ku-morris-walker-printing-1893-001"
+      ],
+      "object": "ku-morris-walker-printing-1893",
+      "predicate": "authored",
+      "relation_id": "rel-morris-topic-7453a00a63d3035",
+      "scope": "莫里斯与沃克联合署名1893年《印刷》；不称唯一作者。",
+      "subject": "ku-william-morris",
+      "time": null
+    },
+    {
+      "evidence_ids": [
+        "evd-morris-topic-final-20261202-ku-morris-walker-printing-1893-001"
+      ],
+      "object": "ku-morris-walker-printing-1893",
+      "predicate": "authored",
+      "relation_id": "rel-morris-topic-0b5cc27fbc8a5a0",
+      "scope": "艾莫瑞·沃克与莫里斯联合署名1893年《印刷》；不以此确认1888原稿及改写过程。",
+      "subject": "ku-emery-walker",
+      "time": null
+    }
+  ],
+  "student_review": {
+    "reported_by": "用户",
+    "reported_on": "2026-12-02",
+    "status": "用户自述已核验并更正或补充",
+    "scope": "代表性卡片与出处；未提供逐项本人勾选范围",
+    "item_count": null,
+    "signature_record": false
+  },
+  "followup": {
+    "printing_locator": "专题浏览卡与配套输入、准备证据包已补为L4-5",
+    "agent_followup": "对照实际文件确认引用位置、来源原文、13张卡与12条关系及压缩包一致性",
+    "canonical_release_changed": false,
+    "prepared_input_not_applied_to_canonical": true
+  },
+  "current_topic_card_sha256": {
+    "ku-arts-and-crafts-movement": "7d48b4179bd67025e29ffc8158af32593ce3120bf7c55f237202348b55f8a85d",
+    "ku-kelmscott-press": "fee4cdce1c9c7a965daa007cd4eb285e14597280e4b9794a0b83f9badaf392dd",
+    "ku-morris-firm": "3f3a86b600c0f3f859e55ead824b7c4fe367cf22436bfdd324ee64ed6c631a33",
+    "ku-emery-walker": "812de0e5ff7dac81056f231deae329fd37264d7e8596e273f130d08559945a02",
+    "ku-john-ruskin": "142feb6071bfa89c87272d83247f0df71d219e1bf41c36f50c0fc2bdfe9cc0ee",
+    "ku-may-morris": "be24dc15b3a9db355491f135ea7bc47053a5b54cfa1fe3ce69ac19e6cebd5592",
+    "ku-william-morris": "043105545d929594565f8f6e61e7fddcda00276ef502bc501fef0c9098a7abb4",
+    "ku-kelmscott-chaucer-1896": "8eb7bb099c40d66d8fb5e85c8cd19b645f444486322d592cc7a0e8a729439506",
+    "ku-morris-relations-art-labour-1890": "fc69b4a6b6b0fb3626acf7edd1c5573407de32c9e1297cb1c1708230f3115664",
+    "ku-morris-revival-handicraft-text": "f652a64b3d3d5b1c137651482af0a5462171f3216c9b13f9f66c2cfeeaffe8dd",
+    "ku-morris-useful-work-text": "515e92497b59551aa2c8b7b56c5121cf3d642ae174b388e55d0f6076afcd89e0",
+    "ku-morris-walker-printing-1893": "18b08fa14df81c19fc8358d720c12e1db9b089ed6e827b75fe3cb8e283f84aea",
+    "ku-artichoke-carpet-wmg-n14": "23e3e26166b1cfbf9c76fffcf634b23f79ec9def988acba35ff325fbd8842110"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "ku-artichoke-carpet-wmg-n14": {
+    "canonical_path": "03-knowledge/releases/morris-topic-reviewed-library-20261202/units/works/ku-artichoke-carpet-wmg-n14.md",
+    "canonical_sha256": "23e3e26166b1cfbf9c76fffcf634b23f79ec9def988acba35ff325fbd8842110",
+    "topic_view_path": "cards/works/ku-artichoke-carpet-wmg-n14.md",
+    "topic_view_sha256": "23e3e26166b1cfbf9c76fffcf634b23f79ec9def988acba35ff325fbd8842110"
+  },
+  "ku-arts-and-crafts-movement": {
+    "canonical_path": "03-knowledge/releases/morris-topic-reviewed-library-20261202/units/cultures/ku-arts-and-crafts-movement.md",
+    "canonical_sha256": "12b77afd982a334cf2acb25b954097fc322b5f56c0dddab45643fb3ee0f370da",
+    "topic_view_path": "cards/cultures/ku-arts-and-crafts-movement.md",
+    "topic_view_sha256": "7d48b4179bd67025e29ffc8158af32593ce3120bf7c55f237202348b55f8a85d"
+  },
+  "ku-emery-walker": {
+    "canonical_path": "03-knowledge/releases/morris-topic-reviewed-library-20261202/units/persons/ku-emery-walker.md",
+    "canonical_sha256": "b3b46937604f933130fa59b079748ab6bc9f024dc2b9dc72ec3ad06571bb33af",
+    "topic_view_path": "cards/persons/ku-emery-walker.md",
+    "topic_view_sha256": "812de0e5ff7dac81056f231deae329fd37264d7e8596e273f130d08559945a02"
+  },
+  "ku-john-ruskin": {
+    "canonical_path": "03-knowledge/releases/morris-topic-reviewed-library-20261202/units/persons/ku-john-ruskin.md",
+    "canonical_sha256": "525c67250514688487c8896fc16ff722a28c8f6b2cb3eeef20c2338f502b938b",
+    "topic_view_path": "cards/persons/ku-john-ruskin.md",
+    "topic_view_sha256": "142feb6071bfa89c87272d83247f0df71d219e1bf41c36f50c0fc2bdfe9cc0ee"
+  },
+  "ku-kelmscott-chaucer-1896": {
+    "canonical_path": "03-knowledge/releases/morris-topic-reviewed-library-20261202/units/publications/ku-kelmscott-chaucer-1896.md",
+    "canonical_sha256": "8eb7bb099c40d66d8fb5e85c8cd19b645f444486322d592cc7a0e8a729439506",
+    "topic_view_path": "cards/publications/ku-kelmscott-chaucer-1896.md",
+    "topic_view_sha256": "8eb7bb099c40d66d8fb5e85c8cd19b645f444486322d592cc7a0e8a729439506"
+  },
+  "ku-kelmscott-press": {
+    "canonical_path": "03-knowledge/releases/morris-topic-reviewed-library-20261202/units/institutions/ku-kelmscott-press.md",
+    "canonical_sha256": "9934b7a32c9e7474a647f12728ae39730c1fbb94ca76213777b7327bb436cf59",
+    "topic_view_path": "cards/institutions/ku-kelmscott-press.md",
+    "topic_view_sha256": "fee4cdce1c9c7a965daa007cd4eb285e14597280e4b9794a0b83f9badaf392dd"
+  },
+  "ku-may-morris": {
+    "canonical_path": "03-knowledge/releases/morris-topic-reviewed-library-20261202/units/persons/ku-may-morris.md",
+    "canonical_sha256": "be24dc15b3a9db355491f135ea7bc47053a5b54cfa1fe3ce69ac19e6cebd5592",
+    "topic_view_path": "cards/persons/ku-may-morris.md",
+    "topic_view_sha256": "be24dc15b3a9db355491f135ea7bc47053a5b54cfa1fe3ce69ac19e6cebd5592"
+  },
+  "ku-morris-firm": {
+    "canonical_path": "03-knowledge/releases/morris-topic-reviewed-library-20261202/units/institutions/ku-morris-firm.md",
+    "canonical_sha256": "3f3a86b600c0f3f859e55ead824b7c4fe367cf22436bfdd324ee64ed6c631a33",
+    "topic_view_path": "cards/institutions/ku-morris-firm.md",
+    "topic_view_sha256": "3f3a86b600c0f3f859e55ead824b7c4fe367cf22436bfdd324ee64ed6c631a33"
+  },
+  "ku-morris-relations-art-labour-1890": {
+    "canonical_path": "03-knowledge/releases/morris-topic-reviewed-library-20261202/units/publications/ku-morris-relations-art-labour-1890.md",
+    "canonical_sha256": "fc69b4a6b6b0fb3626acf7edd1c5573407de32c9e1297cb1c1708230f3115664",
+    "topic_view_path": "cards/publications/ku-morris-relations-art-labour-1890.md",
+    "topic_view_sha256": "fc69b4a6b6b0fb3626acf7edd1c5573407de32c9e1297cb1c1708230f3115664"
+  },
+  "ku-morris-revival-handicraft-text": {
+    "canonical_path": "03-knowledge/releases/morris-topic-reviewed-library-20261202/units/publications/ku-morris-revival-handicraft-text.md",
+    "canonical_sha256": "f652a64b3d3d5b1c137651482af0a5462171f3216c9b13f9f66c2cfeeaffe8dd",
+    "topic_view_path": "cards/publications/ku-morris-revival-handicraft-text.md",
+    "topic_view_sha256": "f652a64b3d3d5b1c137651482af0a5462171f3216c9b13f9f66c2cfeeaffe8dd"
+  },
+  "ku-morris-useful-work-text": {
+    "canonical_path": "03-knowledge/releases/morris-topic-reviewed-library-20261202/units/publications/ku-morris-useful-work-text.md",
+    "canonical_sha256": "515e92497b59551aa2c8b7b56c5121cf3d642ae174b388e55d0f6076afcd89e0",
+    "topic_view_path": "cards/publications/ku-morris-useful-work-text.md",
+    "topic_view_sha256": "515e92497b59551aa2c8b7b56c5121cf3d642ae174b388e55d0f6076afcd89e0"
+  },
+  "ku-morris-walker-printing-1893": {
+    "canonical_path": "03-knowledge/releases/morris-topic-reviewed-library-20261202/units/publications/ku-morris-walker-printing-1893.md",
+    "canonical_sha256": "0d932760a60659ff8cd52361019f206de27c2106b0ffc1d72864765740f18397",
+    "topic_view_path": "cards/publications/ku-morris-walker-printing-1893.md",
+    "topic_view_sha256": "18b08fa14df81c19fc8358d720c12e1db9b089ed6e827b75fe3cb8e283f84aea",
+    "previous_topic_view_sha256": "0d932760a60659ff8cd52361019f206de27c2106b0ffc1d72864765740f18397",
+    "topic_revision_note": "本人复核后将topic-content引用L5补为L4-5；仅专题浏览副本补正，原规范发布快照保留。"
+  },
+  "ku-william-morris": {
+    "canonical_path": "03-knowledge/releases/morris-topic-reviewed-library-20261202/units/persons/ku-william-morris.md",
+    "canonical_sha256": "074cf322554e2a5db6f5c326bac3f3f7d9365c862ae9fe9bb8db9f8d15aa0aa7",
+    "topic_view_path": "cards/persons/ku-william-morris.md",
+    "topic_view_sha256": "043105545d929594565f8f6e61e7fddcda00276ef502bc501fef0c9098a7abb4"
+  }
+}

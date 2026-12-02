@@ -1,0 +1,103 @@
+{
+  "morris-topic-final-20261202-carpet": {
+    "accessed_date": "2026-12-02",
+    "citation": "carpet；莫里斯专题外部文本已审选段；https://wmgallery.org.uk/object/artichoke-machine-woven-kidderminster-carpet-small-section-with-border/",
+    "coverage": "reviewed_excerpts_only",
+    "independence_group": "external-morris-carpet",
+    "kind": "text",
+    "sha256": "1e21f67d271fa4229f484070826ac6c2bde2c499427cc67ce9fed2b885a33072",
+    "source_id": "morris-topic-final-20261202-carpet",
+    "url": "https://wmgallery.org.uk/object/artichoke-machine-woven-kidderminster-carpet-small-section-with-border/"
+  },
+  "morris-topic-final-20261202-printing": {
+    "accessed_date": "2026-12-02",
+    "citation": "printing；莫里斯专题外部文本已审选段；https://en.wikisource.org/wiki/Arts_and_Crafts_Essays/Printing",
+    "coverage": "reviewed_excerpts_only",
+    "independence_group": "morris-original-text-family-printing",
+    "kind": "text",
+    "sha256": "a49c9fe2b841abe86e0b2cd58d0f06173c6d6782bbffd7c624a9778194b2dcfe",
+    "source_id": "morris-topic-final-20261202-printing",
+    "url": "https://en.wikisource.org/wiki/Arts_and_Crafts_Essays/Printing"
+  },
+  "morris-topic-final-20261202-relations": {
+    "accessed_date": "2026-12-02",
+    "citation": "relations；莫里斯专题外部文本已审选段；https://www.marxists.org/archive/morris/works/1890/relations.htm",
+    "coverage": "reviewed_excerpts_only",
+    "independence_group": "morris-original-text-family-relations",
+    "kind": "text",
+    "sha256": "55957053782f46005d3a7103febac64bb730936ae6f61efd011e0d77b2d6d523",
+    "source_id": "morris-topic-final-20261202-relations",
+    "url": "https://www.marxists.org/archive/morris/works/1890/relations.htm"
+  },
+  "morris-topic-final-20261202-revival": {
+    "accessed_date": "2026-12-02",
+    "citation": "revival；莫里斯专题外部文本已审选段；https://www.marxists.org/archive/morris/works/1888/handcrft.htm",
+    "coverage": "reviewed_excerpts_only",
+    "independence_group": "morris-original-text-family-revival",
+    "kind": "text",
+    "sha256": "80c5a11ee571f5a72e860ed59bb0d6769188890915365e3a993661b56369c207",
+    "source_id": "morris-topic-final-20261202-revival",
+    "url": "https://www.marxists.org/archive/morris/works/1888/handcrft.htm"
+  },
+  "morris-topic-final-20261202-sparling": {
+    "accessed_date": "2026-12-02",
+    "citation": "sparling；莫里斯专题外部文本已审选段；https://archive.org/download/kelmscottpresswi00spar/kelmscottpresswi00spar_djvu.txt",
+    "coverage": "reviewed_excerpts_only",
+    "independence_group": "external-morris-sparling",
+    "kind": "text",
+    "sha256": "bf9524d46db12ad8168de20cea09a1e31abab1f34a92d12136fd9c322a2186a6",
+    "source_id": "morris-topic-final-20261202-sparling",
+    "url": "https://archive.org/download/kelmscottpresswi00spar/kelmscottpresswi00spar_djvu.txt"
+  },
+  "morris-topic-final-20261202-useful": {
+    "accessed_date": "2026-12-02",
+    "citation": "useful；莫里斯专题外部文本已审选段；https://www.marxists.org/archive/morris/works/1884/useful.htm",
+    "coverage": "reviewed_excerpts_only",
+    "independence_group": "morris-original-text-family-useful",
+    "kind": "text",
+    "sha256": "4f2c17d86a80a1a957994b1f37d49bd14735ba638ed12d721b8d012c043f5def",
+    "source_id": "morris-topic-final-20261202-useful",
+    "url": "https://www.marxists.org/archive/morris/works/1884/useful.htm"
+  },
+  "morris-topic-final-20261202-vam": {
+    "accessed_date": "2026-12-02",
+    "citation": "vam；莫里斯专题外部文本已审选段；https://www.vam.ac.uk/articles/willam-morris-textiles",
+    "coverage": "reviewed_excerpts_only",
+    "independence_group": "external-morris-vam",
+    "kind": "text",
+    "sha256": "8c8b6f6c9c6b0395cc51a3efbd297db3edb283dae14c33a5d4898799171137ac",
+    "source_id": "morris-topic-final-20261202-vam",
+    "url": "https://www.vam.ac.uk/articles/willam-morris-textiles"
+  },
+  "wdh-ch10-with-ch08-ch09-page-checked-passages-20261130": {
+    "citation": "世界设计史第十章十六卡及八九章共享支持原页核对选段；第十章PDF2/250、5—13/253—261、17—18/265—266、20/268、22—24/270—272、26—27/274—275；第八章PDF26/214；第九章PDF3/229、8/234",
+    "independence_group": "book_world-design-history-zh-working-copy",
+    "kind": "text",
+    "sha256": "fe1b1392a9cf0e9e135e1a299d0c0e090f59b8cff681410c6caa9c8c003abdd2",
+    "source_id": "wdh-ch10-with-ch08-ch09-page-checked-passages-20261130"
+  },
+  "wdh-crossbook52-original-proof-20261201-src-10": {
+    "citation": "王受之《世界现代设计史》第二版版本族；用户材料标签gift；第三章 现代设计的前奏：“工艺美术”与“新艺术”运动；具体印次未核；仅以下定向选段已核；派生自 wang-gift-ch03-text-20261128；不代表原全文校勘完成；与原书同一独立性组。",
+    "coverage": "targeted_reviewed_excerpts_only",
+    "independence_group": "book_wang-modern-design-history-2ed-family",
+    "kind": "text",
+    "sha256": "dea1c2c6350456c7ae7baa3eead78e34b6b31c14cb817de3a6af176b0ecca642",
+    "source_id": "wdh-crossbook52-original-proof-20261201-src-10"
+  },
+  "wdh-crossbook52-original-proof-20261201-src-11": {
+    "citation": "用户指定解析文本；第十章 手工艺理想与艺术运动；未独立核验出版版本；仅以下定向选段已核；派生自 ch10-parser-text-20261125；不代表原全文校勘完成；与原书同一独立性组。",
+    "coverage": "targeted_reviewed_excerpts_only",
+    "independence_group": "book_world-design-history-zh-working-copy",
+    "kind": "text",
+    "sha256": "fb6659c201ab19756cba3ea1529cbef636d753b07a722cd2b4d44f3beb2a43e5",
+    "source_id": "wdh-crossbook52-original-proof-20261201-src-11"
+  },
+  "wdh-crossbook52-original-proof-20261201-src-12": {
+    "citation": "04 第四章 “工艺美术”运动的 平面设计；用户解析文本，版次及PDF转写未验收；仅以下定向选段已核；派生自 wgd-ch04-parser-text-20261128；不代表原全文校勘完成；与原书同一独立性组。",
+    "coverage": "targeted_reviewed_excerpts_only",
+    "independence_group": "book_wang-world-graphic-design-history-working-copy",
+    "kind": "text",
+    "sha256": "982b36cd7e4fc24ccc73b2300be33aa540de05942a652d98828d4bde7359c49a",
+    "source_id": "wdh-crossbook52-original-proof-20261201-src-12"
+  }
+}
