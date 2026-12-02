@@ -1,0 +1,34 @@
+{
+  "topic_knowledge_units": 13,
+  "topic_relations": 12,
+  "unit_types": {
+    "person": 4,
+    "institution": 2,
+    "publication": 5,
+    "culture": 1,
+    "work": 1
+  },
+  "relation_types": {
+    "authored": 5,
+    "influenced": 3,
+    "published_by": 1,
+    "led": 1,
+    "parent_of": 1,
+    "collaborated_with": 1
+  },
+  "reference_items": 10,
+  "source_registry_records": 11,
+  "human_review": {
+    "status": "本人已确认完成代表性内容复核并更正或补充",
+    "item_count": null
+  },
+  "agent_review": {
+    "cards": 9,
+    "statements": 20,
+    "authorship_relations": 5
+  },
+  "github_status": "published",
+  "canonical_release": "morris-topic-reviewed-library-20261202",
+  "delivery_correction": "Printing topic-content L5 → L4-5；规范快照不覆盖",
+  "github_repository": "https://github.com/s29823925-sys/design-history-coursework"
+}
