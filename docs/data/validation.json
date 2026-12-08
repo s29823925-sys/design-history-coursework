@@ -1,0 +1,43 @@
+{
+  "schema": "atlas_public_validation_v1",
+  "date": "2026-12-08",
+  "stats": {
+    "entity_cards": 742,
+    "point_cards": 8891,
+    "total_cards": 9633,
+    "formal_relations": 169,
+    "analysis_relations": 61,
+    "navigation_relations": 9008,
+    "chapter_memberships": 9739,
+    "chapters": 74,
+    "point_evidence": 9973,
+    "chapter_links": 159,
+    "chapters_world_design_history": 37
+  },
+  "unique_ids": true,
+  "all_current_cards_available": true,
+  "all_relation_endpoints_valid": true,
+  "formal_relations_have_evidence": true,
+  "chapter_memberships_exact": true,
+  "public_private_info_check": true,
+  "browser": {
+    "browser": "Microsoft Edge headless / native Chromium CDP",
+    "all_current_cards_drawn": 9633,
+    "all_detail_shards_loaded": 9633,
+    "evidence_rows_in_public_projection": 11355,
+    "chapters_filtered": 74,
+    "search_and_empty_search": true,
+    "cross_book_label": true,
+    "native_wheel_and_drag": true,
+    "layer_toggles": true,
+    "mobile_390_no_overflow": true,
+    "reduced_motion": true,
+    "offline_file_protocol": true,
+    "console_exceptions": []
+  },
+  "limits": [
+    "导航连接不等于正式历史或论证关系",
+    "未新增全书外部史实核实结论",
+    "其他书籍未以8891知识点的粒度重新录入"
+  ]
+}
